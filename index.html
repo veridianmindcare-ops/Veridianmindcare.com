@@ -261,6 +261,13 @@
   @media (max-width:980px){.ins-list{grid-template-columns:repeat(4,1fr)}}
   @media (max-width:620px){.ins-list{grid-template-columns:repeat(2,1fr);gap:10px}.ins-list li{height:70px;padding:8px}.ins-list img{max-height:32px}}
 
+
+  .ins-va{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:auto;padding:18px 14px;text-align:center}
+  .ins-va img{max-height:44px;max-width:230px;width:auto}
+  .ins-va p{margin:0;font-weight:700;font-size:15.5px;line-height:1.35;color:var(--ink)}
+  .ins-va p strong{color:var(--sage-900)}
+  @media (max-width:620px){.ins-va img{max-height:34px}.ins-va p{font-size:13.5px}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["MedicalClinic","LocalBusiness"],"@id":"https://veridainmindcare.com/#clinic","name":"Veridian MindCare, LLC","url":"https://veridainmindcare.com/","telephone":"+1-571-570-1921","image":"https://veridainmindcare.com/og-image.jpg","description":"Psychiatric and counseling practice in Centreville, Virginia, caring for adults, adolescents and children.","address":{"@type":"PostalAddress","streetAddress":"5675 Stone Rd #300","addressLocality":"Centreville","addressRegion":"VA","postalCode":"20120","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"13:00"}],"medicalSpecialty":"Psychiatric","availableService":[{"@type":"MedicalTherapy","name":"Psychiatric Evaluation"},{"@type":"MedicalTherapy","name":"Medication Management"},{"@type":"MedicalTherapy","name":"Psychotherapy"},{"@type":"MedicalTest","name":"Computerized ADHD Testing"}]},{"@type":"WebSite","@id":"https://veridainmindcare.com/#website","url":"https://veridainmindcare.com/","name":"Veridian MindCare","publisher":{"@id":"https://veridainmindcare.com/#clinic"}}]}</script>
 </head>
@@ -356,7 +363,7 @@
       <li><img src="logos/anthem.svg" alt="Anthem" loading="lazy"></li>
       <li><img src="logos/carefirst.svg" alt="CareFirst BlueCross BlueShield" loading="lazy"></li>
       <li><img src="logos/cigna.svg" alt="Cigna" loading="lazy"></li>
-      <li><img src="logos/unitedhealth.svg" alt="UnitedHealthcare" loading="lazy"></li>
+      <li><img src="logos/unitedhealthcare.svg" alt="UnitedHealthcare" loading="lazy"></li>
       <li><img src="logos/umr.svg" alt="UMR" loading="lazy"></li>
       <li><img src="logos/humana.svg" alt="Humana" loading="lazy"></li>
       <li><img src="logos/tricare.svg" alt="TRICARE" loading="lazy"></li>
@@ -364,7 +371,11 @@
       <li><img src="logos/molina.svg" alt="Molina Healthcare" loading="lazy"></li>
       <li><img src="logos/wellcare.png" alt="WellCare" loading="lazy"></li>
       <li class="ins-text"><span>Beacon Health Options</span></li>
-      <li class="ins-text"><span>Medicaid</span></li>
+      <li><img src="logos/medicaid.svg" alt="Medicaid" loading="lazy"></li>
+        <li class="ins-va">
+          <img src="logos/va.png" alt="U.S. Department of Veterans Affairs" loading="lazy">
+          <p><strong>VA Community Care</strong> | Referral and Prior Authorization Required</p>
+        </li>
       </ul>
       <p class="small muted" style="margin-top:14px">Insurance coverage and network participation vary by plan and provider. Please contact our office to verify your benefits before scheduling.</p>
       <div class="ins-cta">

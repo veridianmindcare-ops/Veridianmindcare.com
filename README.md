@@ -1,12 +1,17 @@
-# Veridian MindCare — GitHub Pages export (insurance update 2)
+# Veridian MindCare — GitHub Pages export (insurance update 3)
 
-Contains: home, services, adhd-evaluation, providers, contact, resources, privacy, book, insurance, verify-insurance
-plus logos/ (insurance logos), images, favicons, 404.html, .nojekyll (do not delete).
+Pages: index.html, insurance/, verify-insurance/, services/, adhd-evaluation/, providers/,
+contact/, resources/, privacy/, book/
+Assets: logos/ (15 files), images, favicons, 404.html, .nojekyll (do not delete)
 
-Upload: replace repository contents with this folder, keep sub-folders. Settings → Pages → main / root.
+New in this version:
+- UnitedHealthcare logo replaced with the official UnitedHealthcare artwork
+- Medicaid logo added (official Medicaid.gov logo)
+- GEHA logo (official) shown
+- VA (U.S. Department of Veterans Affairs) logo with
+  "VA Community Care | Referral and Prior Authorization Required" beneath it,
+  on the homepage and the Insurance page
+- VA Community Care referral/authorization statement added to the Insurance page
 
-Insurance logos are official artwork gathered from the insurers' own websites and public
-logo repositories (Aetna, Anthem, CareFirst, Cigna, UnitedHealthcare/UnitedHealth Group,
-UMR, Humana, TRICARE, GEHA, Molina, WellCare, Medicare). Beacon Health Options and Medicaid
-are shown as text badges (no official logo file obtained).
-Verify Your Insurance form posts to the office email through formsubmit.co.
+Upload: replace repository contents with this folder (keep sub-folders), then
+Settings → Pages → Deploy from branch → main → / (root).
