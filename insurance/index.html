@@ -243,6 +243,14 @@
   @media (max-width:980px){.ins-list{grid-template-columns:repeat(4,1fr)}}
   @media (max-width:620px){.ins-list{grid-template-columns:repeat(2,1fr)}.ins-list li{min-height:66px;font-size:12.5px}}
 
+
+  .ins-list{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin:26px 0 0;padding:0;list-style:none}
+  .ins-list li{display:flex;align-items:center;justify-content:center;height:84px;padding:10px 12px;border:1px solid var(--sand);border-radius:10px;background:#fff}
+  .ins-list img{max-width:88%;max-height:44px;width:auto;height:auto;object-fit:contain;display:block}
+  .ins-list .ins-text span{font-weight:700;font-size:13px;line-height:1.2;text-align:center;color:var(--ink)}
+  @media (max-width:980px){.ins-list{grid-template-columns:repeat(4,1fr)}}
+  @media (max-width:620px){.ins-list{grid-template-columns:repeat(2,1fr);gap:10px}.ins-list li{height:70px;padding:8px}.ins-list img{max-height:32px}}
+
 </style>
 </head>
 <body>
@@ -290,22 +298,22 @@
 <p class="lead">We accept Medicaid, Medicare, and many major commercial insurance plans. Our team is happy to verify your benefits before your appointment.</p>
 </div>
 <ul class="ins-list" aria-label="Insurance plans we accept">
-      <li><span>Aetna</span></li>
-      <li><span>Anthem</span></li>
-      <li><span>CareFirst BlueCross BlueShield</span></li>
-      <li><span>Cigna</span></li>
-      <li><span>UnitedHealthcare</span></li>
-      <li><span>UMR</span></li>
-      <li><span>Humana</span></li>
-      <li><span>TRICARE</span></li>
-      <li><span>GEHA</span></li>
-      <li><span>Molina Healthcare</span></li>
-      <li><span>WellCare</span></li>
-      <li><span>Beacon Health Options</span></li>
-      <li><span>Medicare</span></li>
-      <li><span>Medicaid</span></li>
-</ul>
-<div class="ins-cta"><a class="btn btn-primary" href="../contact/">Verify Your Insurance</a></div>
+      <li><img src="../logos/aetna.svg" alt="Aetna" loading="lazy"></li>
+      <li><img src="../logos/anthem.svg" alt="Anthem" loading="lazy"></li>
+      <li><img src="../logos/carefirst.svg" alt="CareFirst BlueCross BlueShield" loading="lazy"></li>
+      <li><img src="../logos/cigna.svg" alt="Cigna" loading="lazy"></li>
+      <li><img src="../logos/unitedhealth.svg" alt="UnitedHealthcare" loading="lazy"></li>
+      <li><img src="../logos/umr.svg" alt="UMR" loading="lazy"></li>
+      <li><img src="../logos/humana.svg" alt="Humana" loading="lazy"></li>
+      <li><img src="../logos/tricare.svg" alt="TRICARE" loading="lazy"></li>
+      <li><img src="../logos/geha.png" alt="GEHA" loading="lazy"></li>
+      <li><img src="../logos/molina.svg" alt="Molina Healthcare" loading="lazy"></li>
+      <li><img src="../logos/wellcare.png" alt="WellCare" loading="lazy"></li>
+      <li class="ins-text"><span>Beacon Health Options</span></li>
+      <li class="ins-text"><span>Medicaid</span></li>
+      </ul>
+<p class="small muted" style="margin-top:14px">Insurance coverage and network participation vary by plan and provider. Please contact our office to verify your benefits before scheduling.</p>
+      <div class="ins-cta"><a class="btn btn-primary" href="../verify-insurance/">Verify Your Insurance</a></div>
 <p class="small muted" style="margin-top:14px">Not sure whether your insurance is accepted? Contact our team to verify your coverage and benefits before scheduling.</p>
 </div></section>
 
